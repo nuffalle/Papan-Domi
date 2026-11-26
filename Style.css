@@ -1,3 +1,4 @@
+/* Papan Skor Domino - CSS for domino score board */
 :root{color-scheme:dark;--felt1:#0f5132;--felt2:#06281a;--ivory:#f7f1e1;--ink:#1b1b1b;--gold:#fbbf24;--a:#38bdf8;--b:#fb7185;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
