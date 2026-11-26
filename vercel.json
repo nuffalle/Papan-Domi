@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "builds": {
+    "/**": "echo \"Hello World\""
+  },
+  "routes": [
+    { "src": "/(.*)", "dest": "/$1" }
+  ]
+}
